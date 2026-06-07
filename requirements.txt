@@ -1,0 +1,8 @@
+langchian
+langgraph
+langchain-core
+langchain-groq
+dotenv
+ipykernel
+langchain-ollama
+streamlit 

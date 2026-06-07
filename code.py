@@ -17,7 +17,7 @@ load_dotenv()
 def get_session_history(id):
     return SQLChatMessageHistory(id,"sqlite:///chathistory.db")
 
-llm = ChatGroq(groq_api_key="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", model_name="meta-llama/llama-4-scout-17b-16e-instruct")
+llm = ChatGroq(model_name="meta-llama/llama-4-scout-17b-16e-instruct")
 
 
 system = SystemMessagePromptTemplate.from_template("You are helfpul assistant")
